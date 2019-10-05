@@ -34,3 +34,8 @@ curl -sSL https://get.docker.com/rootless | sh
 # it's optional. Please use it only if you don't want to input the long argument
 set alias docker="docker -H unix://$XDG_RUNTIME_DIR/docker.sock"
 ```
+
+## References
+
+https://medium.com/@tonistiigi/experimenting-with-rootless-docker-416c9ad8c0d6
+https://github.com/moby/moby/blob/master/docs/rootless.md
