@@ -31,8 +31,15 @@ curl -sSL https://get.docker.com/rootless | sh
 ## Configuration
 
 ```bash
-# it's optional. Please use it only if you don't want to input the long argument
+# it's optional. Please use it only if you don't want to input the long argument.
 set alias docker="docker -H unix://$XDG_RUNTIME_DIR/docker.sock"
+```
+
+## Run
+
+```bash
+# if the alias has been set up.
+docker run hello-world
 ```
 
 ## References
